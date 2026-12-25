@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DIVE COFFEE | Coffee Shop</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">DIVE COFFEE ☕</h1>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#cart">My Cart 🛒 (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="tagline">DIVE DEEPER. TASTE BETTER.</p>
+
+            <h2>Your Daily Dose of Happiness</h2>
+
+            <p>
+                Enjoy freshly brewed coffee, delicious desserts,
+                and a cozy atmosphere at DIVE COFFEE.
+            </p>
+
+            <a href="#menu" class="btn">Explore Our Menu</a>
+
+        </div>
+
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+
+        <h2>Our Popular Coffee</h2>
+
+        <p class="section-description">
+            Made with love and freshly brewed every day.
+        </p>
+
+        <div class="menu-container">
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600"
+                alt="Hot Cappuccino">
+
+                <h3>Cappuccino</h3>
+
+                <p>Rich espresso topped with creamy milk foam.</p>
+
+                <h4>Rs. 450</h4>
+
+                <button class="order-btn" onclick="addToCart('Cappuccino', 450)">
+                    Add to Cart 🛒
+                </button>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600"
+                alt="Iced Coffee">
+
+                <h3>Iced Coffee</h3>
+
+                <p>Refreshing coffee served chilled with ice.</p>
+
+                <h4>Rs. 550</h4>
+
+                <button class="order-btn" onclick="addToCart('Chocolate Frappe', 650)">
+                    Add to Cart 🛒
+                </button>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600"
+                alt="Chocolate Frappe">
+
+                <h3>Chocolate Frappe</h3>
+
+                <p>Cold blended coffee with delicious chocolate.</p>
+
+                <h4>Rs. 650</h4>
+
+                <button class="order-btn" onclick="orderCoffee('Chocolate Frappe')">
+                    Order Now
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+    
+<!-- Shopping Cart Section -->
+
+<section id="cart" class="cart-section">
+
+    <h2>Your Shopping Cart 🛒</h2>
+
+    <p class="section-description">
+        Review your favorite coffee before checkout.
+    </p>
+
+    <div id="cart-items">
+
+        <p class="empty-cart">
+            Your cart is empty. Add some delicious coffee!
+        </p>
+
+    </div>
+
+    <div class="cart-total">
+
+        <h3>Total: Rs. <span id="cart-total">0</span></h3>
+
+        <button class="checkout-btn" onclick="checkout()">
+            Order on WhatsApp
+        </button>
+
+    </div>
+
+</section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+
+        <h2>About Brew Haven</h2>
+
+        <p>
+            DIVE COFFEE is a place where coffee meets comfort.
+            We believe every cup of coffee should bring happiness.
+            Our goal is to serve fresh coffee, delicious flavors,
+            and memorable moments to every customer.
+        </p>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+
+        <h2>Visit Our Coffee Shop</h2>
+
+        <p>Come and enjoy your favorite coffee with us!</p>
+
+        <p>📍 Karachi, Pakistan</p>
+
+        <p>📞 +92 300 1234567</p>
+
+        <p>✉️ divecoffee@shop.com</p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 DIVE Coffee Shop | Made with ❤️ and Coffee</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
